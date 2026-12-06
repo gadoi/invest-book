@@ -25,6 +25,7 @@
 - [Hồi quy OLS CAPM (Beta, Jensen's Alpha, R²) & Biến động EWMA](04-econometrics-and-active-risk/capm-beta-alpha-and-ewma-vol.md)
 - [Ma trận Tương quan, Cụm Rủi ro Ngành & VaR / CVaR bằng VNĐ](04-econometrics-and-active-risk/correlation-clusters-and-var-cvar.md)
 - [Market Regime Switching, Inverse-Vol Risk Parity & 0.25x Kelly](04-econometrics-and-active-risk/regime-risk-parity-kelly-sizing.md)
+- [Kiểm Định Trung Thực: Out-of-Sample, Monte Carlo & Chống Overfitting](04-econometrics-and-active-risk/honest-backtesting-monte-carlo-robustness.md)
 
 ## Chương 5 — Tài Chính Hành Vi & Quản Trị Áp Lực Thần Kinh
 - [Disposition Effect & Loss Aversion (Shefrin • Montier • Thaler)](05-behavioral-finance-and-neuroscience/disposition-effect-and-loss-aversion.md)

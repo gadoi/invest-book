@@ -107,6 +107,7 @@ nav:
       - 04. OLS CAPM (Beta, Alpha, R²) & EWMA Vol: 04-econometrics-and-active-risk/capm-beta-alpha-and-ewma-vol.md
       - 04. Ma trận Tương quan, Cụm Rủi ro & VaR / CVaR: 04-econometrics-and-active-risk/correlation-clusters-and-var-cvar.md
       - 04. Regime Switching, Risk-Parity & 0.25x Kelly: 04-econometrics-and-active-risk/regime-risk-parity-kelly-sizing.md
+      - 04. Kiểm Định Trung Thực (Out-of-Sample & Monte Carlo): 04-econometrics-and-active-risk/honest-backtesting-monte-carlo-robustness.md
   - III. Tâm Lý & Phản Biện:
       - 05. Disposition Effect & Loss Aversion: 05-behavioral-finance-and-neuroscience/disposition-effect-and-loss-aversion.md
       - 05. Taleb — Đuôi béo & Nhiễu vs. Tín hiệu: 05-behavioral-finance-and-neuroscience/taleb-fat-tails-and-randomness.md
