@@ -1,0 +1,44 @@
+name: Deploy Invest-Book MkDocs to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install MkDocs Material & EncryptContent
+        run: pip install -r requirements-docs.txt
+
+      - name: Prepare Clean Docs Directory & Build Encrypted Site
+        env:
+          INVEST_BOOK_PASSWORD: ${{ secrets.INVEST_BOOK_PASSWORD || 'invest2026' }}
+        run: |
+          mkdir -p _mkdocs_src
+          rsync -av --exclude='.git' --exclude='.github' --exclude='.obsidian' --exclude='.agents' --exclude='_mkdocs_src' --exclude='_site' --exclude='portfolio' --exclude='journal' --exclude='raw' --exclude='scripts' --exclude='mkdocs.yml' --exclude='requirements-docs.txt' --exclude='.gitignore' --exclude='DEPLOY_AUTH_GUIDE.md' ./ _mkdocs_src/
+          sed -i 's|^docs_dir: \.$|docs_dir: _mkdocs_src|' mkdocs.yml
+          sed -i 's|^site_dir: \.\./_invest_site$|site_dir: _site|' mkdocs.yml
+          mkdocs build
+
+      - name: Deploy to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./_site
+          publish_branch: gh-pages
+          force_orphan: true

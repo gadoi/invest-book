@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "017381e85d1855c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "345472ec6e55abfc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e4478ef5bd876d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "books/investment-master-library.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "investment-master-library"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "68f0054e0d94554a",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f9e6f229e0047e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c3717c0bc8a19cbb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Trình duyệt tệp"
+            }
+          },
+          {
+            "id": "defe8eeeace5f3e2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Tìm kiếm"
+            }
+          },
+          {
+            "id": "5317b86e6a9c7127",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Đánh dấu"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0a6faa93379df25d",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc13e0e395daa0c5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "998c602b553dba03",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03-bctc-forensic-and-valuation/forensic-35-rules-and-parent-con.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Liên kết đến"
+            }
+          },
+          {
+            "id": "decff962acadf7be",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "03-bctc-forensic-and-valuation/forensic-35-rules-and-parent-con.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liên kết đi ra"
+            }
+          },
+          {
+            "id": "4cd5f02588bcb014",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Thẻ"
+            }
+          },
+          {
+            "id": "779dedd58b9f4963",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tất cả thuộc tính"
+            }
+          },
+          {
+            "id": "6bf33e9bb1b8cebf",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03-bctc-forensic-and-valuation/forensic-35-rules-and-parent-con.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Đề cương"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Mở bộ chuyển đổi nhanh": false,
+      "graph:Mở xem biểu đồ": false,
+      "canvas:Tạo bảng mới": false,
+      "daily-notes:Mở ghi chú hôm nay": false,
+      "templates:Chèn mẫu": false,
+      "command-palette:Mở khay lệnh": false,
+      "bases:Tạo cơ sở mới": false
+    }
+  },
+  "active": "1e4478ef5bd876d9",
+  "lastOpenFiles": [
+    "encryptcontent.cache",
+    "_site/assets/javascripts/decrypt-contents.js",
+    "_site/search/search_index.json",
+    "_site/search",
+    "_site/books/summaries/weston-rulebook-for-arguments/index.html",
+    "_site/books/summaries/weston-rulebook-for-arguments",
+    "_site/books/summaries/vn-market-hard-lessons/index.html",
+    "_site/books/summaries/vn-market-hard-lessons",
+    "_site/books/summaries/thaler-misbehaving/index.html",
+    "_site/books/summaries/thaler-misbehaving",
+    "_site/books/summaries/taleb-skin-in-the-game/index.html",
+    "_site/assets/images/favicon.png",
+    "_mkdocs_src/books/summaries/weston-rulebook-for-arguments.md",
+    "_mkdocs_src/books/summaries/vn-market-hard-lessons.md",
+    "_mkdocs_src/books/summaries/thaler-misbehaving.md",
+    "_mkdocs_src/books/summaries/taleb-skin-in-the-game.md",
+    "_mkdocs_src/books/summaries/taleb-fooled-by-randomness.md",
+    "_mkdocs_src/books/summaries/steenbarger-trading-psychology.md",
+    "_mkdocs_src/books/summaries/soros-alchemy-of-finance.md",
+    "_mkdocs_src/books/summaries/shefrin-beyond-greed-and-fear.md",
+    "_mkdocs_src/books/summaries/murphy-technical-analysis-2026.md",
+    "_mkdocs_src/books/summaries/montier-behavioural-investing.md",
+    "_mkdocs_src/books/summaries/mcraney-not-so-smart-how-minds-change.md",
+    "_mkdocs_src/books/summaries/mark-douglas-trading-in-the-zone.md",
+    "_mkdocs_src/books/summaries/kindleberger-galbraith-volcker-crises.md",
+    "_mkdocs_src/books/summaries/howard-marks-market-cycle.md",
+    "_mkdocs_src/books/summaries/graham-intelligent-investor-2026.md",
+    "_mkdocs_src/books/summaries/dalio-principles-life-work.md",
+    "_mkdocs_src/books/summaries/dalio-changing-world-order.md",
+    "_mkdocs_src/books/summaries/dalio-big-debt-crises.md",
+    "_mkdocs_src/books/summaries/banaji-blindspot-hidden-biases.md",
+    "_mkdocs_src/books/summaries/bad-arguments-100-fallacies.md",
+    "_mkdocs_src/books/psychology-and-neuroscience-catalog.md",
+    "_mkdocs_src/books/macro-and-dalio-catalog.md",
+    "_mkdocs_src/books/investment-master-library.md",
+    "_mkdocs_src/03-bctc-forensic-and-valuation/modern-valuation-4tier-bvps-rnav.md",
+    "_mkdocs_src/03-bctc-forensic-and-valuation/forensic-35-rules-and-parent-con.md"
+  ]
+}

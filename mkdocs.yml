@@ -1,0 +1,144 @@
+site_name: Đầu Tư Chứng Khoán Thực Chiến (Invest-Book Second Brain)
+site_description: Hệ thống Tri thức Đầu tư Chứng khoán Thực chiến 2026 — Buffett, Chu kỳ Nợ Dalio, BCTC 35 Quy tắc, Kinh tế lượng, Tài chính Hành vi & 20 Chuyên khảo Sách Số hóa
+site_url: https://gadoi.github.io/invest-book/
+repo_url: https://github.com/gadoi/invest-book
+repo_name: gadoi/invest-book
+
+docs_dir: .
+site_dir: ../_invest_site
+
+exclude_docs: |
+  .git/
+  .github/
+  .obsidian/
+  .agents/
+  _site/
+  _mkdocs_src/
+  portfolio/
+  journal/
+  raw/
+  scripts/
+  mkdocs.yml
+  requirements-docs.txt
+  .gitignore
+  DEPLOY_AUTH_GUIDE.md
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Chuyển sang chế độ sáng
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Chuyển sang chế độ tối
+
+plugins:
+  - search
+  - encryptcontent:
+      global_password: !ENV [INVEST_BOOK_PASSWORD, "invest2026"]
+      title_prefix: "🔒 "
+      summary: "Tài liệu nghiên cứu đầu tư riêng tư — Vui lòng đăng nhập bằng mật khẩu truy cập."
+      placeholder: "Nhập mật khẩu truy cập invest-book..."
+      decryption_failure_message: "Mật khẩu không chính xác. Vui lòng thử lại."
+      encryption_info_message: "Nội dung được bảo vệ bằng mã hóa AES-256 (mkdocs-encryptcontent)."
+      remember_password: true
+      session_storage: false
+      password_button: true
+      password_button_text: "🔓 Đăng nhập"
+      search_index: encrypted
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Trang Chủ:
+      - Giới Thiệu (README): README.md
+      - Trang Chủ Bản Đồ Tư Duy (Home): Home.md
+      - Mục Lục Tổng (SUMMARY): SUMMARY.md
+      - Sổ Tay Vận Hành AI (AGENTS): AGENTS.md
+      - Quy Chuẩn Cấu Trúc (SCHEMA): SCHEMA.md
+  - I. Triết Lý & Vĩ Mô:
+      - 01. Buffett Business Integrity Gate: 01-buffett-and-moat/buffett-business-integrity-gate.md
+      - 01. Luật Zero-Margin & Call Margin Chéo VN: 01-buffett-and-moat/zero-margin-and-cross-margin-vn.md
+      - 01. Economic Moat & Skin in the Game: 01-buffett-and-moat/economic-moat-and-governance-vn.md
+      - 02. Chu kỳ Nợ 6 Pha Ray Dalio: 02-macro-and-debt-cycles/dalio-big-debt-cycles-and-liquidity.md
+      - 02. Con lắc Tâm lý Howard Marks: 02-macro-and-debt-cycles/howard-marks-cycle-and-pendulum.md
+      - 02. Tính Phản hồi Soros & 5 Pha Kindleberger: 02-macro-and-debt-cycles/soros-reflexivity-and-kindleberger.md
+  - II. BCTC & Kinh Tế Lượng:
+      - 03. Kiểm toán BCTC Kép Mẹ-Con (35 Quy tắc): 03-bctc-forensic-and-valuation/forensic-35-rules-and-parent-con.md
+      - 03. Sát thủ Pha loãng 10 Năm (ESOP / PHT): 03-bctc-forensic-and-valuation/dilution-10y-and-esop-audit.md
+      - 03. Hiện đại hóa Graham — Định giá 4 Tầng RNAV: 03-bctc-forensic-and-valuation/modern-valuation-4tier-bvps-rnav.md
+      - 04. OLS CAPM (Beta, Alpha, R²) & EWMA Vol: 04-econometrics-and-active-risk/capm-beta-alpha-and-ewma-vol.md
+      - 04. Ma trận Tương quan, Cụm Rủi ro & VaR / CVaR: 04-econometrics-and-active-risk/correlation-clusters-and-var-cvar.md
+      - 04. Regime Switching, Risk-Parity & 0.25x Kelly: 04-econometrics-and-active-risk/regime-risk-parity-kelly-sizing.md
+  - III. Tâm Lý & Phản Biện:
+      - 05. Disposition Effect & Loss Aversion: 05-behavioral-finance-and-neuroscience/disposition-effect-and-loss-aversion.md
+      - 05. Taleb — Đuôi béo & Nhiễu vs. Tín hiệu: 05-behavioral-finance-and-neuroscience/taleb-fat-tails-and-randomness.md
+      - 05. Thần kinh học Áp lực (Steenbarger • Douglas): 05-behavioral-finance-and-neuroscience/neuroscience-pressure-protocol.md
+      - 06. Bộ lọc 8 Ngụy biện Chống "Lùa Gà": 06-critical-thinking-and-anti-fallacies/8-investment-fallacies-checklist.md
+      - 06. Tuyên ngôn Kỷ luật — KHÔNG Bê Nguyên 2026: 06-critical-thinking-and-anti-fallacies/what-not-to-copy-in-2026.md
+      - 07. Vi cấu trúc TTCK VN (T+2.5, ETF, Khối ngoại): 07-vn-market-microstructure/vn-board-rules-t25-etf-foreign.md
+  - IV. Thư Viện 20 Sách Số Hóa:
+      - Tổng Hợp Thư Viện 66 Tài Liệu Gốc: books/investment-master-library.md
+      - Danh Mục Sách Vĩ Mô & Ray Dalio: books/macro-and-dalio-catalog.md
+      - Danh Mục Sách Tâm Lý & Ngụy Biện: books/psychology-and-neuroscience-catalog.md
+      - 01. Big Debt Crises (Ray Dalio): books/summaries/dalio-big-debt-crises.md
+      - 02. The Changing World Order (Ray Dalio): books/summaries/dalio-changing-world-order.md
+      - 03. Principles Life & Work (Ray Dalio): books/summaries/dalio-principles-life-work.md
+      - 04. Mastering the Market Cycle (Howard Marks): books/summaries/howard-marks-market-cycle.md
+      - 05. The Alchemy of Finance (George Soros): books/summaries/soros-alchemy-of-finance.md
+      - 06. Khủng hoảng Kindleberger • Galbraith • Volcker: books/summaries/kindleberger-galbraith-volcker-crises.md
+      - 07. Behavioural Investing (James Montier): books/summaries/montier-behavioural-investing.md
+      - 08. Beyond Greed and Fear (Hersh Shefrin): books/summaries/shefrin-beyond-greed-and-fear.md
+      - 09. Misbehaving (Richard Thaler): books/summaries/thaler-misbehaving.md
+      - 10. Fooled by Randomness (Nassim Taleb): books/summaries/taleb-fooled-by-randomness.md
+      - 11. Skin in the Game (Nassim Taleb): books/summaries/taleb-skin-in-the-game.md
+      - 12. Nhà Đầu Tư Thông Minh 2026 (Graham): books/summaries/graham-intelligent-investor-2026.md
+      - 13. Trading Psychology 2.0 (Steenbarger): books/summaries/steenbarger-trading-psychology.md
+      - 14. Trading in the Zone (Mark Douglas): books/summaries/mark-douglas-trading-in-the-zone.md
+      - 15. Phân Tích Kỹ Thuật 2026 (John J. Murphy): books/summaries/murphy-technical-analysis-2026.md
+      - 16. Kinh Nghiệm Xương Máu TTCK VN: books/summaries/vn-market-hard-lessons.md
+      - 17. A Rulebook for Arguments (Weston): books/summaries/weston-rulebook-for-arguments.md
+      - 18. Bad Arguments (100 Fallacies): books/summaries/bad-arguments-100-fallacies.md
+      - 19. Blindspot — Hidden Biases (Banaji): books/summaries/banaji-blindspot-hidden-biases.md
+      - 20. You Are Not So Smart & How Minds Change: books/summaries/mcraney-not-so-smart-how-minds-change.md
+  - V. Checklist Thực Chiến:
+      - Checklist 10 Điểm Trước Khi Mua: 08-checklists-and-playbooks/pre-buy-investment-checklist.md
+      - Quy Trình Màn Hình Đỏ Rực (-3% / -5% / -10%): 08-checklists-and-playbooks/red-screen-panic-protocol.md
+      - Lộ Trình 10 Phút/Ngày & 4 Pha Telegram: 08-checklists-and-playbooks/daily-4-phase-vn-routine.md
