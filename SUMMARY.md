@@ -15,6 +15,7 @@
 - [Chu kỳ Nợ 6 Pha của Ray Dalio & Dòng chảy Thanh khoản](02-macro-and-debt-cycles/dalio-big-debt-cycles-and-liquidity.md)
 - [Con lắc Tâm lý & Vị trí Chu kỳ của Howard Marks](02-macro-and-debt-cycles/howard-marks-cycle-and-pendulum.md)
 - [Tính Phản hồi Soros (Reflexivity) & 5 Pha Bong bóng Kindleberger](02-macro-and-debt-cycles/soros-reflexivity-and-kindleberger.md)
+- [Chu kỳ Thanh khoản (Hiệp 1 – Hiệp 2), Thứ tự Tài sản & Tâm lý TTCK VN](02-macro-and-debt-cycles/crisis-liquidity-sequencing-vn.md)
 
 ## Chương 3 — Kiểm Toán BCTC Tiền Thật & Định Giá 4 Tầng
 - [Kiểm toán BCTC Kép Mẹ–Con (35 Quy tắc) & 5 Cờ Đỏ](03-bctc-forensic-and-valuation/forensic-35-rules-and-parent-con.md)
