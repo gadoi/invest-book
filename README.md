@@ -6,46 +6,21 @@ title: "Giới Thiệu — Đầu Tư Chứng Khoán Thực Chiến (Invest-Book
 
 > **Hệ thống Tri thức + Định lượng + Multi-Agent AI (`v20.0`)** — **Obsidian Second Brain • MkDocs Material (AES-256) • Draw.io • `mcp-vn-stock` • Telegram Hermes Bot**.
 
+> 📂 **Tải / mở file Draw.io gốc (3 trang đầy đủ):** [`assets/vn-stock-ai-architecture-v20.drawio`](assets/vn-stock-ai-architecture-v20.drawio)
+
 ---
 
 ## 🌐 1. Sơ Đồ Tổng Thể Hệ Thống (`v20.0`)
 
-> 📂 **Tải / mở file Draw.io gốc (3 trang đầy đủ):** [`assets/vn-stock-ai-architecture-v20.drawio`](assets/vn-stock-ai-architecture-v20.drawio)
+![Tổng thể hệ thống chứng khoán AI v20.0](assets/diagram-1-tong-the-v20.png)
 
-```mermaid
-flowchart LR
-    L1["📡 1. Dữ Liệu Live<br/>DNSE • Vietcap IQ<br/>Yahoo FED/Brent • OCR"] --> L2["🧠 2. Máy Chủ Nội Bộ<br/>BCTC 35 QT • RSI/RS<br/>Mini-SOAR • Ollama GPU"]
-    L2 --> L3["🧰 3. Tri Thức & MCP<br/>mcp-vn-stock (10 tools)<br/>4 Skills • Invest-Book"]
-    L2 --> U1["💻 Web Tab 10 & 8<br/>SVG Gauges • Sparkline"]
-    L2 --> U2["📱 Telegram Hermes Bot<br/>/homnay • /chamdiem • /menu"]
-    L3 --> U3["🤖 Antigravity AI"]
-```
+## 🤖 2. Luồng Liên Kết 3 AI Agent & Hermes Chatbot 2 Tầng
 
-## 🤖 2. Luồng Liên Kết 3 AI Agent & Chống Lặp Câu
+![Luồng liên kết 3 AI Agent & Hermes Chatbot 2 tầng](assets/diagram-2-luong-3-ai-agent-v20.png)
 
-```mermaid
-flowchart LR
-    IN["📡 Dữ liệu Live"] --> A1["🔍 Agent 1<br/>Diff & Anomaly"]
-    A1 --> A2["🧭 Agent 2<br/>Dual-Path (🅰️ / 🅱️)"]
-    A2 --> A3["🏆 Agent 3<br/>Critic Judge (6 HĐ)"]
-    A3 -->|"✅ ≥ 80đ"| TG["📱 Telegram + Web<br/>[ACK] [24h] [Đóng]"]
-    A3 -.->|"❌ Lặp / Chưa đạt"| A2
-```
+## 🏆 3. Cơ Chế Chấm Điểm 6 Hợp Đồng Rattle (`0–100đ`)
 
-## 🏆 3. Chấm Điểm 6 Hợp Đồng Rattle (`0–100đ`)
-
-```mermaid
-flowchart LR
-    C1["⏱️ C1 Độ tươi (20đ)"] --> J["🏆 Critic Judge<br/>0 – 100 điểm"]
-    C2["🧮 C2 Toán học thật (20đ)"] --> J
-    C3["🛡️ C3 Kỷ luật 0% Margin (20đ)"] --> J
-    C4["🔁 C4 Chống lặp câu (15đ)"] --> J
-    C5["🚨 C5 Ngày Đỏ Rực (15đ)"] --> J
-    C6["🤖 C6 Bot & SOAR (10đ)"] --> J
-    J --> G1["🟢 85–100: Xuất sắc"]
-    J --> G2["🟡 70–84: Lưu ý"]
-    J --> G3["🔴 &lt;70: Hiệu chỉnh"]
-```
+![Cơ chế chấm điểm 6 Hợp đồng Rattle](assets/diagram-3-cham-diem-rattle-v20.png)
 
 ---
 
