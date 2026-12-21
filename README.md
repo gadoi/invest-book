@@ -18,9 +18,9 @@ title: "Giới Thiệu — Đầu Tư Chứng Khoán Thực Chiến (Invest-Book
 
 ![Luồng liên kết 3 AI Agent & Hermes Chatbot 2 tầng](assets/diagram-2-luong-3-ai-agent-v20.png)
 
-## 🏆 3. Cơ Chế Chấm Điểm 6 Hợp Đồng Rattle (`0–100đ`)
+## 🏆 3. Cơ Chế Chấm Điểm 6 Tiêu Chí Kiểm Chứng (`0–100đ`)
 
-![Cơ chế chấm điểm 6 Hợp đồng Rattle](assets/diagram-3-cham-diem-rattle-v20.png)
+![Cơ chế chấm điểm 6 Tiêu chí kiểm chứng](assets/diagram-3-cham-diem-rattle-v20.png)
 
 ---
 

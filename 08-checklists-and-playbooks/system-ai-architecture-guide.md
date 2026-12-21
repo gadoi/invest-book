@@ -1,5 +1,5 @@
 ---
-title: Sơ Đồ Kiến Trúc Tổng Thể, Luồng 3 AI Agent & Chấm Điểm Rattle (v20.0)
+title: Sơ Đồ Kiến Trúc Tổng Thể, Luồng 3 AI Agent & Chấm Điểm 6 Tiêu Chí (v20.0)
 tags:
   - architecture
   - drawio
@@ -27,9 +27,9 @@ updated: 2026-12-21
 
 ---
 
-## 3️⃣ Cơ Chế Chấm Điểm 6 Hợp Đồng Rattle (`0–100đ`)
+## 3️⃣ Cơ Chế Chấm Điểm 6 Tiêu Chí Kiểm Chứng (`0–100đ`)
 
-![Cơ chế chấm điểm 6 Hợp đồng Rattle](../assets/diagram-3-cham-diem-rattle-v20.png)
+![Cơ chế chấm điểm 6 Tiêu chí kiểm chứng](../assets/diagram-3-cham-diem-rattle-v20.png)
 
 | Mã HĐ | Tiêu chí kiểm chứng | Điểm | Quy tắc `requires / ensures` |
 |---|---|---:|---|
@@ -49,7 +49,7 @@ updated: 2026-12-21
 | Lệnh Telegram | Tác dụng | Bộ 4 Skills + 1 MCP |
 |---|---|---|
 | `/homnay` | Diff-First + 2 nhánh Ngày Đỏ Rực | `vn-stock-command-center` |
-| `/chamdiem` | Kiểm toán 6 Hợp đồng Rattle (`0–100đ`) | `vn-bctc-forensic-auditor` |
+| `/chamdiem` | Chấm điểm 6 Tiêu chí kiểm chứng (`0–100đ`) | `vn-bctc-forensic-auditor` |
 | `/cases` | Mini-SOAR Cases kèm 3 nút 1 chạm | `vn-macro-oil-fed-strategist` |
 | `/chuky` | 3 tín hiệu Hiệp 1↔2 + FED/Brent | `invest-book-second-brain` |
 | `/menu` | Bàn phím 6 nút + chat tự nhiên | **`mcp-vn-stock` (10 tools)** |

@@ -44,7 +44,7 @@
 - [Checklist 10 Điểm Bắt Buộc Trước Khi Bấm Nút Mua](08-checklists-and-playbooks/pre-buy-investment-checklist.md)
 - [Quy Trình Ứng Phó Khi Màn Hình Đỏ Rực (-3% / -5% / -10%)](08-checklists-and-playbooks/red-screen-panic-protocol.md)
 - [Lộ Trình 10 Phút/Ngày & 4 Khung Giờ Telegram Phiên VN](08-checklists-and-playbooks/daily-4-phase-vn-routine.md)
-- [Sơ Đồ Kiến Trúc Tổng Thể, Luồng 3 AI Agent & Chấm Điểm Rattle (Draw.io)](08-checklists-and-playbooks/system-ai-architecture-guide.md)
+- [Sơ Đồ Kiến Trúc Tổng Thể, Luồng 3 AI Agent & Chấm Điểm 6 Tiêu Chí (Draw.io)](08-checklists-and-playbooks/system-ai-architecture-guide.md)
 
 ## Thư Viện Sách Gốc & 20 Chuyên Khảo Số Hóa Sâu
 - [Thư Viện Tổng Hợp 66 Tài Liệu Gốc (Link Mở Thẳng Ổ D)](books/investment-master-library.md)
